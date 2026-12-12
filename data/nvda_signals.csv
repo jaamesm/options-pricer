@@ -1,5 +1,17 @@
 ticker,kind,strike,expiry_date,expiry,mid,market_iv,atm_iv,hist_vol,iv_vs_atm,iv_vs_hist,signal
-NVDA,call,110.0,2026-12-31,0.0548,18.825,79.87,69.62,107.67,10.25,-27.8,IV elevated vs ATM skew
-NVDA,put,110.0,2026-12-31,0.0548,2.77,76.79,69.48,107.67,7.31,-30.87,IV elevated vs ATM skew
-NVDA,put,110.0,2027-01-08,0.0767,3.5,72.43,66.57,107.67,5.86,-35.24,IV elevated vs ATM skew
-NVDA,put,110.0,2027-01-15,0.0959,4.175,70.77,65.56,107.67,5.21,-36.9,IV elevated vs ATM skew
+NVDA,call,110.0,2026-12-31,0.0521,19.55,70.58,62.22,108.27,8.37,-37.68,IV elevated vs ATM skew
+NVDA,call,115.0,2026-12-31,0.0521,15.7,69.97,62.22,108.27,7.75,-38.3,IV elevated vs ATM skew
+NVDA,put,110.0,2026-12-31,0.0521,1.825,70.88,61.91,108.27,8.96,-37.39,IV elevated vs ATM skew
+NVDA,put,115.0,2026-12-31,0.0521,2.74,67.64,61.91,108.27,5.73,-40.62,IV elevated vs ATM skew
+NVDA,call,110.0,2027-01-08,0.074,20.7,71.33,61.81,108.27,9.53,-36.93,IV elevated vs ATM skew
+NVDA,call,115.0,2027-01-08,0.074,16.65,66.89,61.81,108.27,5.08,-41.38,IV elevated vs ATM skew
+NVDA,put,110.0,2027-01-08,0.074,2.52,67.63,60.17,108.27,7.46,-40.64,IV elevated vs ATM skew
+NVDA,call,110.0,2027-01-15,0.0932,21.275,68.35,61.1,108.27,7.25,-39.91,IV elevated vs ATM skew
+NVDA,call,115.0,2027-01-15,0.0932,17.55,66.33,61.1,108.27,5.23,-41.93,IV elevated vs ATM skew
+NVDA,put,110.0,2027-01-15,0.0932,3.175,66.66,60.26,108.27,6.4,-41.61,IV elevated vs ATM skew
+NVDA,call,110.0,2027-01-22,0.1123,21.975,67.48,59.66,108.27,7.82,-40.79,IV elevated vs ATM skew
+NVDA,call,115.0,2027-01-22,0.1123,18.225,64.81,59.66,108.27,5.15,-43.45,IV elevated vs ATM skew
+NVDA,put,110.0,2027-01-22,0.1123,3.65,64.81,58.86,108.27,5.94,-43.46,IV elevated vs ATM skew
+NVDA,call,110.0,2027-01-29,0.1315,22.725,67.42,60.21,108.27,7.21,-40.85,IV elevated vs ATM skew
+NVDA,put,110.0,2027-01-29,0.1315,4.25,64.51,59.45,108.27,5.06,-43.76,IV elevated vs ATM skew
+NVDA,put,140.0,2027-01-29,0.1315,16.55,49.55,59.45,108.27,-9.9,-58.72,IV depressed vs ATM skew

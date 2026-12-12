@@ -1,83 +1,83 @@
 {
-  "generated": "2026-12-11 01:00 UTC",
+  "generated": "2026-12-12 01:04 UTC",
   "tickers": [
     {
       "symbol": "SPY",
       "name": "S&P 500 ETF",
       "price": null,
       "changePct": null,
-      "atmIv": 21.2,
-      "atmIvChange": 3.08,
+      "atmIv": 20.34,
+      "atmIvChange": -0.86,
       "skewType": "put",
-      "skewValue": 8.74,
-      "skewChange": 0.03,
-      "histVol": 27.08,
-      "histVolChange": -0.08
+      "skewValue": 8.61,
+      "skewChange": -0.13,
+      "histVol": 28.19,
+      "histVolChange": 1.11
     },
     {
       "symbol": "QQQ",
       "name": "Nasdaq-100 ETF",
       "price": null,
       "changePct": null,
-      "atmIv": 30.39,
-      "atmIvChange": 3.71,
+      "atmIv": 28.26,
+      "atmIvChange": -2.13,
       "skewType": "put",
-      "skewValue": 7.4,
-      "skewChange": -0.05,
-      "histVol": 41.87,
-      "histVolChange": -0.17
+      "skewValue": 7.48,
+      "skewChange": 0.08,
+      "histVol": 42.62,
+      "histVolChange": 0.75
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "price": null,
       "changePct": null,
-      "atmIv": 26.84,
-      "atmIvChange": 2.92,
-      "skewType": "put",
-      "skewValue": 7.44,
-      "skewChange": 0.03,
-      "histVol": 24.69,
-      "histVolChange": -0.07
+      "atmIv": 25.02,
+      "atmIvChange": -1.82,
+      "skewType": "call",
+      "skewValue": 9.51,
+      "skewChange": 5.56,
+      "histVol": 26.22,
+      "histVolChange": 1.53
     },
     {
       "symbol": "TSLA",
       "name": "Tesla Inc.",
       "price": null,
       "changePct": null,
-      "atmIv": 50.9,
-      "atmIvChange": 0.72,
+      "atmIv": 49.72,
+      "atmIvChange": -1.18,
       "skewType": "call",
-      "skewValue": 6.98,
-      "skewChange": 0.31,
+      "skewValue": 7.13,
+      "skewChange": 0.15,
       "histVol": 71.61,
-      "histVolChange": -0.17
+      "histVolChange": 0.0
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp.",
       "price": null,
       "changePct": null,
-      "atmIv": 68.03,
-      "atmIvChange": -1.43,
+      "atmIv": 60.68,
+      "atmIvChange": -7.35,
       "skewType": "call",
-      "skewValue": 10.25,
-      "skewChange": 3.27,
-      "histVol": 107.67,
-      "histVolChange": 0.36
+      "skewValue": 7.04,
+      "skewChange": -3.21,
+      "histVol": 108.27,
+      "histVolChange": 0.6
     },
     {
       "symbol": "GLD",
       "name": "Gold ETF",
       "price": null,
       "changePct": null,
-      "atmIv": 28.48,
-      "atmIvChange": -0.55,
-      "skewType": "put",
-      "skewValue": 6.61,
-      "skewChange": -3.14,
-      "histVol": 31.44,
-      "histVolChange": 0.62
+      "atmIv": 26.98,
+      "atmIvChange": -1.5,
+      "skewType": "call",
+      "skewValue": 8.02,
+      "skewChange": 2.28,
+      "histVol": 33.49,
+      "histVolChange": 2.05
     }
   ]
 }
