@@ -1,14 +1,5 @@
 ticker,kind,strike,expiry_date,expiry,mid,market_iv,atm_iv,hist_vol,iv_vs_atm,iv_vs_hist,signal
-TSLA,put,310.0,2026-12-31,0.0411,1.635,59.08,50.17,72.63,8.91,-13.55,IV elevated vs ATM skew
-TSLA,put,315.0,2026-12-31,0.0411,2.045,57.98,50.17,72.63,7.81,-14.65,IV elevated vs ATM skew
-TSLA,put,320.0,2026-12-31,0.0411,2.525,56.75,50.17,72.63,6.58,-15.88,IV elevated vs ATM skew
-TSLA,put,325.0,2026-12-31,0.0411,3.125,55.64,50.17,72.63,5.47,-16.99,IV elevated vs ATM skew
-TSLA,put,410.0,2026-12-31,0.0411,48.95,56.63,50.17,72.63,6.46,-16.0,IV elevated vs ATM skew
-TSLA,put,310.0,2027-01-08,0.063,3.125,57.44,50.49,72.63,6.95,-15.19,IV elevated vs ATM skew
-TSLA,put,315.0,2027-01-08,0.063,3.725,56.49,50.49,72.63,6.0,-16.14,IV elevated vs ATM skew
-TSLA,put,320.0,2027-01-08,0.063,4.425,55.55,50.49,72.63,5.07,-17.08,IV elevated vs ATM skew
-TSLA,put,310.0,2027-01-15,0.0822,4.35,56.17,49.94,72.63,6.22,-16.46,IV elevated vs ATM skew
-TSLA,put,315.0,2027-01-15,0.0822,5.125,55.53,49.94,72.63,5.58,-17.1,IV elevated vs ATM skew
-TSLA,put,310.0,2027-01-22,0.1014,5.4,54.75,48.73,72.63,6.02,-17.88,IV elevated vs ATM skew
-TSLA,put,315.0,2027-01-22,0.1014,6.225,54.02,48.73,72.63,5.29,-18.6,IV elevated vs ATM skew
-TSLA,put,310.0,2027-01-29,0.1205,8.0,58.63,53.12,72.63,5.51,-14.0,IV elevated vs ATM skew
+TSLA,put,400.0,2026-12-31,0.0384,30.55,57.85,52.51,72.95,5.34,-15.1,IV elevated vs ATM skew
+TSLA,call,335.0,2027-01-08,0.0603,44.175,32.39,39.62,72.95,-7.23,-40.56,IV depressed vs ATM skew
+TSLA,call,340.0,2027-01-08,0.0603,39.75,33.49,39.62,72.95,-6.13,-39.46,IV depressed vs ATM skew
+TSLA,put,430.0,2027-01-15,0.0795,59.7,59.39,52.03,72.95,7.35,-13.56,IV elevated vs ATM skew
