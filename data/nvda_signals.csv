@@ -1,1 +1,2 @@
-
+ticker,kind,strike,expiry_date,expiry,mid,market_iv,atm_iv,hist_vol,iv_vs_atm,iv_vs_hist,signal
+NVDA,call,120.0,2027-01-08,0.0466,16.65,40.56,46.47,112.04,-5.91,-71.49,IV depressed vs ATM skew

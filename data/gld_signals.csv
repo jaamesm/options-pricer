@@ -1,14 +1,10 @@
 ticker,kind,strike,expiry_date,expiry,mid,market_iv,atm_iv,hist_vol,iv_vs_atm,iv_vs_hist,signal
-GLD,put,300.0,2027-01-08,0.0493,0.61,30.46,24.8,30.41,5.66,0.05,IV elevated vs ATM skew
-GLD,call,287.0,2027-01-15,0.0685,46.375,38.3,25.82,30.41,12.48,7.89,IV elevated vs ATM skew
-GLD,call,288.0,2027-01-15,0.0685,45.4,37.79,25.82,30.41,11.97,7.38,IV elevated vs ATM skew
-GLD,call,292.0,2027-01-15,0.0685,41.65,36.85,25.82,30.41,11.03,6.44,IV elevated vs ATM skew
-GLD,call,293.0,2027-01-15,0.0685,40.6,35.7,25.82,30.41,9.89,5.29,IV elevated vs ATM skew
-GLD,call,294.0,2027-01-15,0.0685,39.625,35.14,25.82,30.41,9.32,4.73,IV elevated vs ATM skew
-GLD,call,299.0,2027-01-15,0.0685,34.75,32.21,25.82,30.41,6.39,1.8,IV elevated vs ATM skew
-GLD,put,290.0,2027-01-15,0.0685,0.575,32.23,25.55,30.41,6.69,1.82,IV elevated vs ATM skew
-GLD,put,293.0,2027-01-15,0.0685,0.685,31.42,25.55,30.41,5.88,1.01,IV elevated vs ATM skew
-GLD,put,370.0,2027-01-15,0.0685,38.6,31.01,25.55,30.41,5.46,0.6,IV elevated vs ATM skew
-GLD,put,375.0,2027-01-15,0.0685,43.45,32.85,25.55,30.41,7.3,2.44,IV elevated vs ATM skew
-GLD,put,380.0,2027-01-15,0.0685,48.225,33.83,25.55,30.41,8.28,3.42,IV elevated vs ATM skew
-GLD,put,290.0,2027-01-22,0.0877,0.79,30.65,24.74,30.41,5.91,0.24,IV elevated vs ATM skew
+GLD,call,287.0,2027-01-15,0.0658,44.9,30.38,25.02,29.67,5.37,0.71,IV elevated vs ATM skew
+GLD,call,288.0,2027-01-15,0.0658,43.95,30.56,25.02,29.67,5.55,0.89,IV elevated vs ATM skew
+GLD,put,290.0,2027-01-15,0.0658,0.585,32.56,26.19,29.67,6.37,2.88,IV elevated vs ATM skew
+GLD,put,292.0,2027-01-15,0.0658,0.665,32.08,26.19,29.67,5.89,2.41,IV elevated vs ATM skew
+GLD,put,293.0,2027-01-15,0.0658,0.7,31.75,26.19,29.67,5.56,2.08,IV elevated vs ATM skew
+GLD,put,365.0,2027-01-15,0.0658,34.85,31.79,26.19,29.67,5.6,2.12,IV elevated vs ATM skew
+GLD,put,380.0,2027-01-15,0.0658,49.3,37.18,26.19,29.67,10.99,7.51,IV elevated vs ATM skew
+GLD,put,285.0,2027-01-22,0.0849,0.635,32.29,25.64,29.67,6.65,2.62,IV elevated vs ATM skew
+GLD,put,375.0,2027-01-29,0.1041,44.65,31.87,25.77,29.67,6.1,2.2,IV elevated vs ATM skew
