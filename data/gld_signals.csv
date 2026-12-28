@@ -1,12 +1,7 @@
 ticker,kind,strike,expiry_date,expiry,mid,market_iv,atm_iv,hist_vol,iv_vs_atm,iv_vs_hist,signal
-GLD,call,290.0,2027-01-08,0.0384,43.075,34.39,23.69,28.97,10.69,5.42,IV elevated vs ATM skew
-GLD,call,285.0,2027-01-15,0.0575,48.375,33.15,23.86,28.97,9.28,4.18,IV elevated vs ATM skew
-GLD,call,287.0,2027-01-15,0.0575,46.6,35.92,23.86,28.97,12.06,6.95,IV elevated vs ATM skew
-GLD,call,288.0,2027-01-15,0.0575,45.525,34.0,23.86,28.97,10.14,5.03,IV elevated vs ATM skew
-GLD,call,292.0,2027-01-15,0.0575,41.85,35.45,23.86,28.97,11.59,6.48,IV elevated vs ATM skew
-GLD,call,293.0,2027-01-15,0.0575,40.825,34.41,23.86,28.97,10.55,5.44,IV elevated vs ATM skew
-GLD,call,295.0,2027-01-15,0.0575,38.675,31.13,23.86,28.97,7.27,2.16,IV elevated vs ATM skew
-GLD,call,296.0,2027-01-15,0.0575,37.7,30.71,23.86,28.97,6.85,1.74,IV elevated vs ATM skew
-GLD,put,365.0,2027-01-15,0.0575,33.125,31.56,24.23,28.97,7.34,2.6,IV elevated vs ATM skew
-GLD,put,370.0,2027-01-15,0.0575,37.725,32.11,24.23,28.97,7.89,3.15,IV elevated vs ATM skew
-GLD,put,380.0,2027-02-19,0.1534,47.875,29.58,24.19,28.97,5.38,0.61,IV elevated vs ATM skew
+GLD,call,287.0,2027-01-15,0.0493,46.6,65.62,24.03,28.06,41.58,37.56,IV elevated vs ATM skew
+GLD,call,292.0,2027-01-15,0.0493,37.975,32.84,24.03,28.06,8.81,4.78,IV elevated vs ATM skew
+GLD,put,357.0,2027-01-15,0.0493,28.65,30.18,25.15,28.06,5.03,2.13,IV elevated vs ATM skew
+GLD,put,360.0,2027-01-15,0.0493,31.575,31.88,25.15,28.06,6.73,3.83,IV elevated vs ATM skew
+GLD,put,365.0,2027-01-15,0.0493,36.425,34.29,25.15,28.06,9.14,6.23,IV elevated vs ATM skew
+GLD,put,290.0,2027-01-22,0.0685,0.505,29.94,24.66,28.06,5.28,1.88,IV elevated vs ATM skew
