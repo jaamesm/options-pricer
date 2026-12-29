@@ -1,3 +1,3 @@
 ticker,kind,strike,expiry_date,expiry,mid,market_iv,atm_iv,hist_vol,iv_vs_atm,iv_vs_hist,signal
-NVDA,put,120.0,2027-01-15,0.0493,0.785,56.21,49.78,111.37,6.43,-55.16,IV elevated vs ATM skew
-NVDA,put,120.0,2027-01-22,0.0685,1.145,53.37,47.76,111.37,5.61,-58.01,IV elevated vs ATM skew
+NVDA,call,125.0,2027-01-15,0.0466,17.775,56.6,49.04,111.28,7.56,-54.68,IV elevated vs ATM skew
+NVDA,call,127.0,2027-01-15,0.0466,16.15,56.56,49.04,111.28,7.53,-54.72,IV elevated vs ATM skew
