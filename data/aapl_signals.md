@@ -1,45 +1,49 @@
 # Options Mispricing Signal Report — AAPL
 
-**Generated:** 2026-12-29  
+**Generated:** 2026-12-30  
 **Method:** IV vs ATM IV per expiry (skew anomaly detection)  
 **Threshold:** ±5.0 percentage points vs ATM IV  
-**Historical Vol (30d):** 19.77%  
+**Historical Vol (30d):** 19.72%  
 
-## Calls (13 flagged)
-
-| Strike | Expiry | Mid | Market IV | ATM IV | IV vs ATM | Hist Vol | Signal |
-|--------|--------|-----|-----------|--------|-----------|----------|--------|
-| 300 | 2027-01-15 | 44.70 | 41.27% | 21.15% | +20.13% | 19.77% | IV elevated vs ATM skew |
-| 315 | 2027-01-15 | 29.90 | 30.78% | 21.15% | +9.63% | 19.77% | IV elevated vs ATM skew |
-| 320 | 2027-01-15 | 25.02 | 27.46% | 21.15% | +6.31% | 19.77% | IV elevated vs ATM skew |
-| 310 | 2027-01-22 | 35.17 | 29.93% | 20.48% | +9.45% | 19.77% | IV elevated vs ATM skew |
-| 315 | 2027-01-22 | 30.62 | 29.24% | 20.48% | +8.76% | 19.77% | IV elevated vs ATM skew |
-| 300 | 2027-01-29 | 45.52 | 33.76% | 23.41% | +10.35% | 19.77% | IV elevated vs ATM skew |
-| 305 | 2027-01-29 | 40.70 | 31.64% | 23.41% | +8.24% | 19.77% | IV elevated vs ATM skew |
-| 305 | 2027-02-19 | 43.10 | 31.74% | 25.66% | +6.08% | 19.77% | IV elevated vs ATM skew |
-| 310 | 2027-02-19 | 38.75 | 30.86% | 25.66% | +5.20% | 19.77% | IV elevated vs ATM skew |
-| 300 | 2027-03-19 | 50.12 | 31.60% | 25.84% | +5.76% | 19.77% | IV elevated vs ATM skew |
-| 305 | 2027-04-16 | 48.52 | 30.53% | 25.49% | +5.04% | 19.77% | IV elevated vs ATM skew |
-| 295 | 2027-05-21 | 59.98 | 31.91% | 25.39% | +6.52% | 19.77% | IV elevated vs ATM skew |
-| 305 | 2027-05-21 | 52.02 | 30.90% | 25.39% | +5.51% | 19.77% | IV elevated vs ATM skew |
-
-## Puts (13 flagged)
+## Calls (18 flagged)
 
 | Strike | Expiry | Mid | Market IV | ATM IV | IV vs ATM | Hist Vol | Signal |
 |--------|--------|-----|-----------|--------|-----------|----------|--------|
-| 318 | 2027-01-15 | 0.56 | 25.29% | 19.67% | +5.62% | 19.77% | IV elevated vs ATM skew |
-| 375 | 2027-01-15 | 31.38 | 25.08% | 19.67% | +5.41% | 19.77% | IV elevated vs ATM skew |
-| 380 | 2027-01-15 | 36.65 | 31.14% | 19.67% | +11.47% | 19.77% | IV elevated vs ATM skew |
-| 310 | 2027-01-22 | 0.58 | 26.44% | 19.88% | +6.55% | 19.77% | IV elevated vs ATM skew |
-| 315 | 2027-01-22 | 0.81 | 25.16% | 19.88% | +5.28% | 19.77% | IV elevated vs ATM skew |
-| 295 | 2027-01-29 | 0.53 | 31.28% | 22.42% | +8.87% | 19.77% | IV elevated vs ATM skew |
-| 300 | 2027-01-29 | 0.67 | 29.95% | 22.42% | +7.53% | 19.77% | IV elevated vs ATM skew |
-| 305 | 2027-01-29 | 0.90 | 28.89% | 22.42% | +6.47% | 19.77% | IV elevated vs ATM skew |
-| 310 | 2027-01-29 | 1.22 | 27.99% | 22.42% | +5.57% | 19.77% | IV elevated vs ATM skew |
-| 300 | 2027-02-05 | 1.29 | 31.60% | 25.91% | +5.70% | 19.77% | IV elevated vs ATM skew |
-| 305 | 2027-02-05 | 1.71 | 30.99% | 25.91% | +5.08% | 19.77% | IV elevated vs ATM skew |
-| 300 | 2027-02-19 | 2.08 | 31.01% | 25.32% | +5.68% | 19.77% | IV elevated vs ATM skew |
-| 295 | 2027-05-21 | 6.25 | 30.45% | 25.41% | +5.04% | 19.77% | IV elevated vs ATM skew |
+| 290 | 2027-01-15 | 53.20 | 62.42% | 23.81% | +38.61% | 19.72% | IV elevated vs ATM skew |
+| 300 | 2027-01-15 | 42.40 | 45.86% | 23.81% | +22.05% | 19.72% | IV elevated vs ATM skew |
+| 305 | 2027-01-15 | 37.67 | 43.53% | 23.81% | +19.72% | 19.72% | IV elevated vs ATM skew |
+| 310 | 2027-01-15 | 33.08 | 41.60% | 23.81% | +17.79% | 19.72% | IV elevated vs ATM skew |
+| 320 | 2027-01-15 | 23.82 | 35.68% | 23.81% | +11.87% | 19.72% | IV elevated vs ATM skew |
+| 325 | 2027-01-15 | 19.23 | 32.07% | 23.81% | +8.26% | 19.72% | IV elevated vs ATM skew |
+| 328 | 2027-01-15 | 17.05 | 30.60% | 23.81% | +6.79% | 19.72% | IV elevated vs ATM skew |
+| 310 | 2027-01-22 | 34.08 | 38.95% | 23.22% | +15.74% | 19.72% | IV elevated vs ATM skew |
+| 315 | 2027-01-22 | 28.98 | 34.04% | 23.22% | +10.82% | 19.72% | IV elevated vs ATM skew |
+| 305 | 2027-01-29 | 39.77 | 40.27% | 26.18% | +14.09% | 19.72% | IV elevated vs ATM skew |
+| 305 | 2027-02-19 | 42.00 | 36.20% | 27.92% | +8.28% | 19.72% | IV elevated vs ATM skew |
+| 300 | 2027-03-19 | 48.80 | 34.46% | 27.19% | +7.27% | 19.72% | IV elevated vs ATM skew |
+| 310 | 2027-03-19 | 40.60 | 32.78% | 27.19% | +5.59% | 19.72% | IV elevated vs ATM skew |
+| 290 | 2027-04-16 | 59.95 | 35.46% | 26.69% | +8.77% | 19.72% | IV elevated vs ATM skew |
+| 300 | 2027-04-16 | 51.20 | 33.09% | 26.69% | +6.40% | 19.72% | IV elevated vs ATM skew |
+| 305 | 2027-04-16 | 47.25 | 32.53% | 26.69% | +5.84% | 19.72% | IV elevated vs ATM skew |
+| 290 | 2027-05-21 | 62.73 | 34.42% | 28.05% | +6.37% | 19.72% | IV elevated vs ATM skew |
+| 295 | 2027-05-21 | 58.60 | 33.67% | 28.05% | +5.62% | 19.72% | IV elevated vs ATM skew |
+
+## Puts (12 flagged)
+
+| Strike | Expiry | Mid | Market IV | ATM IV | IV vs ATM | Hist Vol | Signal |
+|--------|--------|-----|-----------|--------|-----------|----------|--------|
+| 315 | 2027-01-15 | 0.55 | 25.87% | 18.58% | +7.29% | 19.72% | IV elevated vs ATM skew |
+| 318 | 2027-01-15 | 0.66 | 24.90% | 18.58% | +6.32% | 19.72% | IV elevated vs ATM skew |
+| 320 | 2027-01-15 | 0.84 | 24.38% | 18.58% | +5.80% | 19.72% | IV elevated vs ATM skew |
+| 315 | 2027-01-22 | 0.94 | 24.83% | 19.04% | +5.80% | 19.72% | IV elevated vs ATM skew |
+| 295 | 2027-01-29 | 0.59 | 31.23% | 21.96% | +9.26% | 19.72% | IV elevated vs ATM skew |
+| 365 | 2027-01-29 | 23.68 | 15.53% | 21.96% | -6.43% | 19.72% | IV depressed vs ATM skew |
+| 295 | 2027-02-05 | 1.12 | 32.49% | 26.81% | +5.69% | 19.72% | IV elevated vs ATM skew |
+| 300 | 2027-02-05 | 1.54 | 32.09% | 26.81% | +5.29% | 19.72% | IV elevated vs ATM skew |
+| 300 | 2027-02-19 | 2.29 | 30.86% | 25.03% | +5.82% | 19.72% | IV elevated vs ATM skew |
+| 385 | 2027-02-19 | 42.83 | 19.41% | 25.03% | -5.63% | 19.72% | IV depressed vs ATM skew |
+| 290 | 2027-03-19 | 2.70 | 31.15% | 25.20% | +5.95% | 19.72% | IV elevated vs ATM skew |
+| 290 | 2027-04-16 | 3.80 | 30.16% | 24.73% | +5.43% | 19.72% | IV elevated vs ATM skew |
 
 ---
 *Generated by options-pricer mispricing scanner*
